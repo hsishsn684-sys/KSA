@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* شريط علوي */
+.browser-header {
+  height: 55px;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.browser-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #111827;
+  font-weight: 500;
+}
+
+.browser-logo {
+  width: 18px;
+  height: 18px;
+}
+
+/* خلفية ضبابية */
+.background {
+  position: fixed;
+  inset: 0;
+  background: url("bg.jpg") center/cover no-repeat;
+  filter: blur(12px);
+  z-index: -1;
+}
+
+/* المحتوى */
+.container {
+  text-align: center;
+  padding: 60px 15px;
+  color: white;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid rgba(255,255,255,0.6);
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: #38bdf8;
+  color: white;
+  font-size: 16px;
+}
+
+/* الحسابات */
+.accounts {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.account {
+  width: 90px;
+  background: rgba(255,255,255,0.15);
+  padding: 15px 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.account img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  padding: 6px;
+
+}
+
+.account span {
+  font-size: 12px;
+}
+
+.account:hover {
+  transform: translateY(-6px) scale(1.05);
+  background: rgba(255,255,255,0.3);
+}
+
+.hidden {
+  display: none;
+}
+
+/* موبايل */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+  .tagline {
+    font-size: 14px;
+  }
+}/* ترتيب الشعار ويا الاسم فوق */
+.browser-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.browser-logo {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* أيقونات التطبيقات تكون دائرية */
+.account img {
+  border-radius: 50%;
+}
